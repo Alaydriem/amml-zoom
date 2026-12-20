@@ -1,7 +1,7 @@
 namespace    = "alaydriem"
 name         = "zoom"
 display_name = "Zoom"
-version      = "26.63.8"
+version      = "26.71.1"
 author       = "Alaydriem"
 config_path  = "config.hcl"
 

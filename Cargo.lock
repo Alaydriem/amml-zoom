@@ -1599,7 +1599,7 @@ checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
 
 [[package]]
 name = "zoom-amml"
-version = "26.63.8"
+version = "26.71.1"
 dependencies = [
  "amm-client",
  "amm-core",
@@ -1611,7 +1611,7 @@ dependencies = [
 
 [[package]]
 name = "zoom-bench"
-version = "26.63.8"
+version = "26.71.1"
 dependencies = [
  "amm-core",
  "criterion",
@@ -1620,7 +1620,7 @@ dependencies = [
 
 [[package]]
 name = "zoom-core"
-version = "26.63.8"
+version = "26.71.1"
 dependencies = [
  "amm-core",
  "curia",
